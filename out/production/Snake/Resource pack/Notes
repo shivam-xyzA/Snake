@@ -1,0 +1,27 @@
+//positions of menu button=============================>
+
+play     => 277,168 and 521,238
+control  => 277,258 and 521,332
+music    => 277,250 and 521,420
+exit     => 277,440 and 521,510
+
+
+//position for head and eyes==========================>
+
+head      eye1    eye2
+Right head
+150  ->   183,    183
+80   ->   88 ,    102
+
+left head
+150  ->   162,    162
+80   ->   88 ,    102
+
+up head
+150  ->   157,    171
+80   ->   91 ,    91
+
+down head
+150  ->   157,    171
+80   ->   115 ,   115
+
